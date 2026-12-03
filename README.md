@@ -19,7 +19,15 @@ or CSV depending on your preference.
  NTRIP BCEP      ──┘             (pierce points)                            + console
 ```
 
-It combines three building blocks:
+Example: 90', 3 estimates, western europe using centipede network:
+
+<div style="display; flex; gap; 10px;">
+    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/front-page/centipede_tec1.png alt="Plot">
+    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/front-page/centipede_tec2.png alt="Plot">
+    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/front-page/centipede_tec3.png alt="Plot">
+</div>
+
+This application combines three building blocks:
 
 - [NTRIP clients](https://github.com/nav-solutions/gnss-qc/blob/main/docs/ntrip.md): one per station, plus optional ephemerides streams,
 - [TEC from signal observations](https://github.com/nav-solutions/gnss-qc/blob/main/docs/obs_tec.md): leveled slant TEC and

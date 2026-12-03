@@ -22,13 +22,6 @@ default = ["log"]
 # Verbose logs
 log = ["dep:log"]
 
-ntrip = [
-    "rtcm",
-    "dep:ntrip-client",
-    "dep:tokio",
-    "dep:futures",
-]
-
 [dependencies]
 thiserror = "2"
 strum = "0.27"
@@ -39,6 +32,7 @@ anise = { version = "0.10", optional = true }
 ionex = { version = "0.2", default-features = false }
 gnss-rs = { version = "2", features = ["serde"] }
 hifitime = { version = "4", features = ["serde", "std"] }
+gnss-qc = { version = "0.8", features = ["rtcm", "ionex"]}
 gnss-qc-traits = { version = "0.6", features = ["processing"] }
 serde = { version = "1", optional = true, default-features = false, features = ["derive"] }
 # ntrip-client = { version = "0.3", optional = true, default-features = false, features = ["log"] }
