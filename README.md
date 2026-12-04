@@ -1,6 +1,13 @@
 tec-cli :earth_americas:
 ========================
 
+[![Rust](https://github.com/nav-solutions/tec-cli/actions/workflows/rust.yml/badge.svg)](https://github.com/nav-solutions/tec-cli/actions/workflows/rust.yml)
+[![Rust](https://github.com/nav-solutions/tec-cli/actions/workflows/daily.yml/badge.svg)](https://github.com/nav-solutions/tec-cli/actions/workflows/daily.yml)
+[![crates.io](https://img.shields.io/crates/v/tec-cli.svg)](https://crates.io/crates/tec-cli)
+
+[![MRSV](https://img.shields.io/badge/MSRV-1.92.0-orange?style=for-the-badge)](https://github.com/rust-lang/rust/releases/tag/1.92.0)
+[![License](https://img.shields.io/badge/license-MPL_2.0-orange?style=for-the-badge&logo=mozilla)](https://github.com/rtk-rs/tec-cli/blob/main/LICENSE)
+
 `tec-cli` is a command-line utility that reconstructs the Ionosphere TEC
 (Total Electron Content) from signals observations gathered by an RTK network.
 
