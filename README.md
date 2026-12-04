@@ -29,9 +29,9 @@ or CSV depending on your preference.
 Example: 90', 3 estimates, western europe using centipede network (script is `centipede.sh`):
 
 <div style="display; flex; gap; 10px;">
-    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/front-page/centipede_tec1.png alt="Plot">
-    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/front-page/centipede_tec2.png alt="Plot">
-    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/front-page/centipede_tec3.png alt="Plot">
+    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/centipede_tec1.png alt="Plot">
+    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/centipede_tec2.png alt="Plot">
+    <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/centipede_tec3.png alt="Plot">
 </div>
 
 This application combines three building blocks:
