@@ -1,0 +1,48 @@
+[package]
+name = "tec-cli"
+version = "0.1.0"
+license = "MPL-2.0"
+authors = ["Guillaume W. Bres <guillaume.bressaix@gmail.com>"]
+description = "Ionosphere TEC reconstruction app"
+homepage = "https://github.com/nav-solutions"
+repository = "https://github.com/nav-solutions/tec-cli"
+keywords = ["geo", "gnss", "gps"]
+categories = ["science", "science::geo"]
+edition = "2021"
+
+[package.metadata]
+msrv = "1.82"
+
+[package.metadata.docs.rs]
+rustdoc-args = ["--cfg", "docrs", "--generate-link-to-definition"]
+
+[features]
+default = ["log"]
+
+# Verbose logs
+log = ["dep:log", "dep:env_logger"]
+
+[dependencies]
+thiserror = "2"
+strum = "0.27"
+strum_macros = "0.26"
+itertools = "0.14"
+
+log = { version = "0.4", optional = true }
+env_logger = { version = "0.11", optional = true }
+
+futures = { version = "0.3", optional = true }
+tokio = { version = "1", optional = true, features = ["rt", "time"] }
+
+anise = { version = "0.10", optional = true }
+hifitime = { version = "4", features = ["serde", "std"] }
+ionex = { version = "0.2", default-features = false }
+gnss-rs = { version = "2", features = ["serde"] }
+gnss-qc = { version = "0.9", features = ["rtcm", "ionex", "ntrip"]}
+gnss-qc-traits = { version = "0.6", features = ["processing"] }
+ntrip-client = { version = "0.4", default-features = false, features = ["log"] }
+
+[dev-dependencies]
+log = "0.4"
+env_logger = "0.11"
+serde_json = { version = "1", features = ["float_roundtrip"] }
