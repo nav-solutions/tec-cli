@@ -24,7 +24,7 @@ log = ["dep:log", "dep:env_logger"]
 
 [dependencies]
 thiserror = "2"
-strum = "0.27"
+strum = "0.28"
 strum_macros = "0.26"
 itertools = "0.14"
 
