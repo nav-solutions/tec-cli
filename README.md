@@ -1,5 +1,5 @@
-tec-cli :world:
-===============
+tec-cli :earth_americas:
+========================
 
 `tec-cli` is a command-line utility that reconstructs the Ionosphere TEC
 (Total Electron Content) from signals observations gathered by an RTK network.

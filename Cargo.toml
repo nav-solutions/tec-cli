@@ -1,6 +1,6 @@
 [package]
 name = "tec-cli"
-version = "0.0.1-alpha"
+version = "0.0.1"
 license = "MPL-2.0"
 authors = ["Guillaume W. Bres <guillaume.bressaix@gmail.com>"]
 description = "Ionosphere TEC reconstruction app"
@@ -38,12 +38,9 @@ anise = { version = "0.10", optional = true }
 hifitime = { version = "4", features = ["serde", "std"] }
 ionex = { version = "0.2", default-features = false }
 gnss-rs = { version = "2", features = ["serde"] }
-# gnss-qc = { version = "0.8", features = ["rtcm", "ionex"]}
-gnss-qc = { path = "/home/gbres/github/nav-solutions/gnss-qc", features = ["rtcm", "ionex", "ntrip"]}
+gnss-qc = { version = "0.9", features = ["rtcm", "ionex", "ntrip"]}
 gnss-qc-traits = { version = "0.6", features = ["processing"] }
-serde = { version = "1", optional = true, default-features = false, features = ["derive"] }
-# ntrip-client = { version = "0.3", optional = true, default-features = false, features = ["log"] }
-ntrip-client = { path = "/home/gbres/github/nav-solutions/ntrip-client", optional = true, default-features = false, features = ["log"] }
+ntrip-client = { version = "0.4", default-features = false, features = ["log"] }
 
 [dev-dependencies]
 log = "0.4"
