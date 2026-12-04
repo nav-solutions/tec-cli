@@ -51,13 +51,13 @@ use the `obs2tec` pipeline provided by our [`rinex command-line`](https://github
 ## Usage
 
 ```bash
-cargo run --release --features ntrip,ionex --example ntrip_tec -- \
+./target/release/tec-cli \
     ntrip://user:password@caster.centipede.fr:2101/STATION1 \
     ntrip://user:password@caster.centipede.fr:2101/STATION2 \
     ntrip://user:password@caster.centipede.fr:2101/STATION3 \
     ephemerides=ntrip://user:password@products.igs-ip.net:2101/BCEP00BKG0 \
     --interval "15 min" --grid 40,55,-5,10 --point "Paris:48.85,2.35" \
-    --output /var/lib/tec
+    --output /tmp
 ```
 
 Each argument `ntrip://[user[:password]@]host[:port]/MOUNT` (`ntrips://` for TLS) is one
@@ -119,12 +119,9 @@ You may feed the output back into GNSS-Qc for different operations. You can also
 the [`rinex-cli`](https://github.com/nav-solutions/rinex-cli) to observe the TEC map:
 
 ```bash
-# run for a while, one estimate every 30'
-./examples/ntrip_tec/centipede.sh
-
 # output map post-processing
 rinex-cli \
-    -f examples/ntrip_tec/OUTPUT/NTRIPTEC_20261770000_01D_15M_GIM.INX \
+    -f OUTPUT/NTRIPTEC_20261770000_01D_15M_GIM.INX \
     tec --region "France:41,51,-5,10"
 ```
 
