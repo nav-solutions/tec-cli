@@ -19,7 +19,7 @@ or CSV depending on your preference.
  NTRIP BCEP      ──┘             (pierce points)                            + console
 ```
 
-Example: 90', 3 estimates, western europe using centipede network:
+Example: 90', 3 estimates, western europe using centipede network (script is `centipede.sh`):
 
 <div style="display; flex; gap; 10px;">
     <img src=https://github.com/nav-solutions/tec-cli/blob/main/plots/front-page/centipede_tec1.png alt="Plot">
@@ -127,14 +127,6 @@ rinex-cli \
     -f examples/ntrip_tec/OUTPUT/NTRIPTEC_20261770000_01D_15M_GIM.INX \
     tec --region "France:41,51,-5,10"
 ```
-
-TEC evolution over 90mins, 3 continental estimates:
-
-<div style="display; flex; gap; 10px;">
-    <img src=https://github.com/nav-solutions/gnss-qc/blob/main/plots/front-page/centipede_tec1.png alt="TEC1">
-    <img src=https://github.com/nav-solutions/gnss-qc/blob/main/plots/front-page/centipede_tec2.png alt="TEC2">
-    <img src=https://github.com/nav-solutions/gnss-qc/blob/main/plots/front-page/centipede_tec3.png alt="TEC3">
-</div>
 
 Real-time processing
 ====================
