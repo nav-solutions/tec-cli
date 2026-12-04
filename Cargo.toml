@@ -20,25 +20,30 @@ rustdoc-args = ["--cfg", "docrs", "--generate-link-to-definition"]
 default = ["log"]
 
 # Verbose logs
-log = ["dep:log"]
+log = ["dep:log", "dep:env_logger"]
 
 [dependencies]
 thiserror = "2"
 strum = "0.27"
 strum_macros = "0.26"
-itertools = "0.14.0"
+itertools = "0.14"
+
 log = { version = "0.4", optional = true }
+env_logger = { version = "0.11", optional = true }
+
+futures = { version = "0.3", optional = true }
+tokio = { version = "1", optional = true, features = ["rt", "time"] }
+
 anise = { version = "0.10", optional = true }
+hifitime = { version = "4", features = ["serde", "std"] }
 ionex = { version = "0.2", default-features = false }
 gnss-rs = { version = "2", features = ["serde"] }
-hifitime = { version = "4", features = ["serde", "std"] }
-gnss-qc = { version = "0.8", features = ["rtcm", "ionex"]}
+# gnss-qc = { version = "0.8", features = ["rtcm", "ionex"]}
+gnss-qc = { path = "/home/gbres/github/nav-solutions/gnss-qc", features = ["rtcm", "ionex", "ntrip"]}
 gnss-qc-traits = { version = "0.6", features = ["processing"] }
 serde = { version = "1", optional = true, default-features = false, features = ["derive"] }
 # ntrip-client = { version = "0.3", optional = true, default-features = false, features = ["log"] }
 ntrip-client = { path = "/home/gbres/github/nav-solutions/ntrip-client", optional = true, default-features = false, features = ["log"] }
-tokio = { version = "1", optional = true, features = ["rt", "time"] }
-futures = { version = "0.3", optional = true }
 
 [dev-dependencies]
 log = "0.4"
