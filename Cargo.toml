@@ -24,9 +24,9 @@ log = ["dep:log", "dep:env_logger"]
 
 [dependencies]
 thiserror = "2"
-strum = "0.27"
+strum = "0.28"
 strum_macros = "0.28"
-itertools = "0.14"
+itertools = "0.16"
 
 log = { version = "0.4", optional = true }
 env_logger = { version = "0.11", optional = true }
